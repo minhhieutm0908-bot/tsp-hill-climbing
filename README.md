@@ -3,8 +3,9 @@
 Yêu cầu Python 3.11 trở lên.
 
     pip install -r requirements.txt
-    python -m unittest          # chạy test phần lõi
-    python main.py              # chạy thử với dữ liệu mẫu
+    python -m unittest                    # chạy test
+    python main.py                        # mở giao diện
+    python -m src.benchmark.run --runs 10 # chạy thực nghiệm, kết quả ở results/
 
 ## Phân công file
 | File | Người phụ trách |
@@ -26,3 +27,5 @@ Yêu cầu Python 3.11 trở lên.
     git switch -c feat/ten-viec
     git commit -m "[feat] mô tả ngắn"
     git push -u origin feat/ten-viec
+
+Dữ liệu TSPLIB lấy từ https://github.com/mastqe/tsplib (ghi nguồn trong báo cáo).
